@@ -14,6 +14,9 @@
     p { margin: 0 0 12px; max-width: 56ch; }
     video { display: block; width: 100%; aspect-ratio: 16 / 10; margin: 32px 0; border: 16px solid #ffd91f; border-radius: 12px; background: #ffd91f; }
     a { color: inherit; text-underline-offset: 3px; }
+    .button { display: inline-block; margin-top: 12px; padding: 13px 22px; border-radius: 8px; background: #1c1b17; color: #fff; font-weight: 600; text-decoration: none; }
+    .button:hover { background: #3a382f; }
+    .button:focus-visible { outline: 3px solid #1c1b17; outline-offset: 3px; }
   </style>
 </head>
 <body>
@@ -21,7 +24,7 @@
     <img src="icon.svg" alt="Tempload" width="72" height="72">
     <h1>Downloads that delete themselves</h1>
     <p>Drag a link to the corner, then drop the file into any upload. After 30 minutes it’s gone, and your Downloads folder stays clean.</p>
-    <p>Coming soon to the Chrome Web Store.</p>
+    <p><a class="button" href="https://chromewebstore.google.com/detail/tempload-temporary-downlo/cbjhcaolnhldfblobmhkephomnchmimi">Add to Chrome</a></p>
     <video src="grab.webm" autoplay muted playsinline controls aria-label="A link is dragged to the corner of the page, where Tempload keeps the file. The file is then dropped on an upload."></video>
     <p><a href="privacy/">Privacy policy</a> · <a href="mailto:info@avgj.de">info@avgj.de</a></p>
   </main>
